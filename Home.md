@@ -1,3 +1,4 @@
+# Visión general sobre la arquitectura del cliente Android
 ## Diagrama estructural
 ![](https://github.com/UNIZAR-30226-2018-03/AndroidApp/blob/master/diagrams/General_structural_diagram.png)
 
